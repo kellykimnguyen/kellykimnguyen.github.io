@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kelly Nguyen</title>
+<meta name="claude:search" content="Personal portfolio website for Kelly Nguyen, a cognitive science student. Visitors read an introduction, browse experience, open two product case studies (a product strategy case competition and an interactive course demand dashboard with sample data), see photos and view a resume. Guava pink and leaf green, with simple photos.">
+<meta name="description" content="Kelly Nguyen studies cognitive science and data science at UC Berkeley and works where business meets tech.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='17' r='14' fill='%235f9a4a'/%3E%3Ccircle cx='16' cy='17' r='11.5' fill='%23fff'/%3E%3Ccircle cx='16' cy='17' r='9.5' fill='%23ff8fa3'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:"Baloo 2";font-weight:600;font-display:swap;src:url(fonts/baloo-2-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Baloo 2";font-weight:700;font-display:swap;src:url(fonts/baloo-2-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Be Vietnam Pro";font-weight:400;font-display:swap;src:url(fonts/be-vietnam-pro-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Be Vietnam Pro";font-weight:500;font-display:swap;src:url(fonts/be-vietnam-pro-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Be Vietnam Pro";font-weight:600;font-display:swap;src:url(fonts/be-vietnam-pro-latin-600-normal.woff2) format("woff2")}
+/* Guava palette: flesh, blush, leaf, rind, seed */
+:root{color-scheme:light;--flesh:#ff9fb0;--blush:#ffe3e8;--leaf:#17402c;--rind:#5f9a4a;--mint:#dff0d3;--seed:#ffe48f;--white:#fff;--soft:#466354;--line:#cfdccb;--short:#f0688a;--seats:#2f7d4f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--white);color:var(--leaf);font:400 17px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:"Baloo 2","Be Vietnam Pro",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,6vw,60px)}h2{font-size:clamp(29px,4vw,38px)}h3{font-size:23px;line-height:1.2}
+p{margin:0;max-width:66ch}a{color:inherit;text-underline-offset:4px}img{display:block;max-width:100%}ul{margin:0;padding:0;list-style:none}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:24px}.band{padding-block:clamp(48px,7vw,80px)}
+.pink{background:var(--flesh)}.blush{background:var(--blush)}.mint{background:var(--mint)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:8px 24px;border:0;border-radius:99px;background:var(--leaf);color:#fff;font:600 16px/1.3 "Be Vietnam Pro",sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#235c40}.btn.alt{background:#fff;color:var(--leaf)}.btn.alt:hover{background:var(--seed)}
+:focus-visible{outline:3px solid var(--leaf);outline-offset:3px}footer :focus-visible{outline-color:var(--seed)}main:focus,.view:focus{outline:0}
+.lead{font-size:19px}.small{font-size:14.5px;color:var(--soft)}.stackd>*+*{margin-top:16px}
+.back{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:2px solid var(--mint)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:4px 24px;flex-wrap:wrap;padding-block:8px}
+.logo{display:flex;align-items:center;gap:10px;font:700 24px/1 "Baloo 2",sans-serif;text-decoration:none;min-height:44px}.logo svg{width:34px}
+nav{display:flex;gap:4px}nav a{display:flex;align-items:center;min-height:44px;padding:0 16px;border-radius:99px;text-decoration:none;font-weight:500}
+nav a:hover{background:var(--blush)}nav a[aria-current]{background:var(--flesh);font-weight:600}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:8px;background:#fff;padding:8px;z-index:9}
+@media(max-width:600px){header .wrap{padding-inline:14px}nav{width:100%;justify-content:space-between;gap:0}nav a{padding:0 10px;font-size:14.5px;white-space:nowrap}.logo{min-height:36px}}
+</style>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap">
+  <a class="logo" href="#home"><svg viewBox="0 0 34 36" aria-hidden="true"><path d="M17 7C18 2 23 0 29 2c-2 5-7 7-12 5z" fill="#5f9a4a"/><circle cx="17" cy="20" r="15" fill="#5f9a4a"/><circle cx="17" cy="20" r="12.4" fill="#fff"/><circle cx="17" cy="20" r="10.4" fill="#ff9fb0"/><g fill="#ffe48f"><circle cx="17" cy="14.5" r="1.5"/><circle cx="22" cy="18" r="1.5"/><circle cx="20" cy="24" r="1.5"/><circle cx="14" cy="24" r="1.5"/><circle cx="12" cy="18" r="1.5"/></g></svg>Kelly Nguyen</a>
+  <nav aria-label="Main"><a href="#about">About me</a><a href="#experience">Experience</a><a href="#products">Products</a><a href="files/Kelly_Nguyen_Resume.pdf" data-view="#resume" target="_blank" rel="noopener">Resume</a></nav>
+</div></header>
+
+<main id="main" tabindex="-1">
+
+<!-- ============ HOME ============ -->
+<section class="view" id="v-home">
+<style>
+.hero .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(36px,5vw,64px)}
+.hero h2{font-size:26px;margin-top:22px}.hero p{margin-top:8px}.hero .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.me{width:min(100%,420px);height:auto;margin-inline:auto;border-radius:8px}
+.edu{display:grid;grid-template-columns:1fr 2fr;gap:24px 48px}.edu li{display:grid;grid-template-columns:1fr auto;gap:2px 24px;padding-block:20px;border-top:2px solid var(--line)}.edu li:first-child{border:0;padding-top:4px}.edu .when{font-weight:600}
+.doors{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:28px}
+.door{display:flex;flex-direction:column;background:#fff;border-radius:28px 28px 28px 6px;overflow:hidden;text-decoration:none}
+.door .pic{height:210px;overflow:hidden;background:var(--mint)}.door .pic img{width:100%;height:100%;object-fit:cover}.door .txt{padding:20px 24px 24px}.door p{margin-top:4px}
+.door:hover h3{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}
+.door .minis{display:grid;gap:12px;align-content:center;padding:0 28px}.minis i{display:flex;gap:2px;height:20px}.minis b{background:var(--seats);border-radius:4px 0 0 4px}.minis u{background:var(--short);border-radius:0 4px 4px 0}
+@media(max-width:820px){.hero .wrap,.edu{grid-template-columns:1fr}.me{order:-1;width:min(100%,340px);margin-inline:0}.doors{grid-template-columns:1fr}.door .pic{height:180px}}
+@media(max-width:520px){.edu li{grid-template-columns:1fr}}
+</style>
+<div class="hero pink"><div class="wrap">
+  <div><h1>Hi, I’m Kelly!</h1>
+    <h2>Who am I?</h2>
+    <p class="lead">I’m a Vietnamese American first-generation student from Los Angeles, studying the intersection of human thought and technology. I’m interested in roles where business and tech meet.</p>
+    <div class="acts"><a class="btn" href="#products">See my products</a><a class="btn alt" href="#about">About me</a></div></div>
+  <img class="me" src="img/headshot.jpg" width="900" height="900" alt="Kelly smiling in a black blazer">
+</div></div>
+<div class="band"><div class="wrap edu"><h2>Education</h2><ul>
+  <li><h3>UC Berkeley</h3><span class="when">Jan 2026 – May 2028</span><p>Cognitive Science (Business Concentration), Data Science Minor</p></li>
+  <li><h3>El Camino College</h3><span class="when">Aug 2023 – Dec 2025</span><p>Business Administration</p></li></ul></div></div>
+<div class="band mint"><div class="wrap"><h2>Take a look around</h2><div class="doors">
+  <a class="door" href="#about"><div class="pic"><img src="img/marina.jpg" alt="" style="object-position:20% 78%"></div><div class="txt"><h3>About me</h3><p>Life outside tech, my degrees and a few favorite photos.</p></div></a>
+  <a class="door" href="#experience"><div class="pic"><img src="img/aso.jpg" alt="" style="object-position:50% 60%"></div><div class="txt"><h3>Experience</h3><p>Product, community and student leadership roles.</p></div></a>
+  <a class="door" href="#products"><div class="pic minis blush" aria-hidden="true"><i><b style="width:62%"></b><u style="width:34%"></u></i><i><b style="width:54%"></b><u style="width:24%"></u></i><i><b style="width:60%"></b><u style="width:10%"></u></i><i><b style="width:40%"></b><u style="width:6%"></u></i></div><div class="txt"><h3>Products</h3><p>A product strategy case and a course demand dashboard.</p></div></a>
+</div></div></div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="view" id="v-about">
+<style>
+.top{padding-block:clamp(36px,5vw,60px)}.top p{margin-top:12px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px 64px}.two h2{margin-bottom:16px}
+.hob{display:grid;gap:14px}.hob li{display:flex;align-items:center;gap:16px;font-size:19px;font-weight:500}.hob svg{width:52px;height:52px;flex:none;padding:11px;border-radius:50% 50% 50% 12px;background:var(--blush);fill:none;stroke:var(--leaf);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.deg{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.deg li{padding:8px 18px;border-radius:99px;background:var(--seed);font-weight:500}.deg b{font-weight:600;margin-right:6px}
+.photos{display:grid;grid-template-columns:repeat(6,1fr);gap:28px 20px;margin-top:24px}
+.photos figure{margin:0;grid-column:span 2}.photos figure.w{grid-column:span 3}
+.photos img{width:100%;aspect-ratio:1.12;object-fit:cover;border-radius:8px}.photos .w img{aspect-ratio:1.9}.photos figcaption{padding-top:8px;font-size:15px;color:var(--soft)}
+@media(max-width:760px){.two{grid-template-columns:1fr}.photos{gap:20px 14px}.photos figure,.photos figure.w{grid-column:span 6}.photos img{aspect-ratio:1.4}}
+</style>
+<div class="pink top"><div class="wrap"><h1>About me</h1><p class="lead">When I’m not thinking about products, I’m usually outdoors or behind a camera.</p></div></div>
+<div class="band"><div class="wrap two">
+  <div><h2>Life outside tech</h2><ul class="hob">
+    <li><svg viewBox="0 0 24 24"><path d="M2 20 9 7l4 7 3-5 6 11z"/></svg>Hiking</li>
+    <li><svg viewBox="0 0 24 24"><path d="M12 4 2 20h20zM12 11l-4 9h8z"/></svg>Camping</li>
+    <li><svg viewBox="0 0 24 24"><path d="M8 3h6a5 5 0 0 1 5 5v7a6 6 0 0 1-12 0V8M7 8l-3 4"/></svg>Rock climbing</li>
+    <li><svg viewBox="0 0 24 24"><path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="3.5"/></svg>Photography</li>
+    <li><svg viewBox="0 0 24 24"><path d="m4 20 1-5L16 4l4 4L9 19zM13 7l4 4"/></svg>Design work</li></ul></div>
+  <div><h2>Nine associate degrees</h2><p>All awarded in June 2025.</p>
+    <ul class="deg"><li><b>AS</b>Business</li><li><b>AA</b>Economics</li><li><b>AS-T</b>Biology</li><li><b>AS</b>General Science</li><li><b>AS</b>Physical Science</li><li><b>AA</b>Psychology</li><li><b>AA</b>Sociology</li><li><b>AA</b>Anthropology</li><li><b>AA</b>Social Justice</li></ul></div>
+</div></div>
+<div class="band" style="padding-top:0"><div class="wrap"><h2>Photos</h2><div class="photos">
+  <figure class="w"><img loading="lazy" src="img/camping.jpg" alt="Three friends with arms around each other in front of a still lake and mountains"><figcaption>Camping</figcaption></figure>
+  <figure class="w"><img loading="lazy" src="img/anova.jpg" alt="A large group of students posing on a sunny lawn"><figcaption>ANOVA at Berkeley</figcaption></figure>
+  <figure><img loading="lazy" src="img/dog.jpg" alt="Kelly crouching beside a golden retriever wearing a Halloween bow"><figcaption>On Sproul!</figcaption></figure>
+  <figure><img loading="lazy" src="img/marina.jpg" alt="Kelly in a plaid scarf at a marina full of sailboats at dusk" style="object-position:20% 70%"><figcaption>Pier 39</figcaption></figure>
+  <figure><img loading="lazy" src="img/embarcadero.jpg" alt="Kelly on the platform at Embarcadero station"><figcaption>San Francisco!</figcaption></figure>
+  <figure style="grid-column:1/-1"><img loading="lazy" src="img/aso.jpg" alt="Students in white stoles posing in front of an Associated Students Organization backdrop" style="aspect-ratio:2.4"><figcaption>The Associated Students Organization at El Camino College</figcaption></figure>
+</div></div></div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section class="view" id="v-experience">
+<style>
+.jobs li{display:grid;grid-template-columns:220px 1fr;gap:4px 28px;padding-block:26px;border-top:2px solid var(--line)}.jobs li:first-child{border:0}
+.jobs time{font-weight:600;display:flex;gap:10px;align-items:baseline}.jobs time::before{content:"";flex:none;width:12px;height:12px;border-radius:50% 50% 50% 0;background:#fff;box-shadow:inset 0 0 0 2.5px var(--rind)}.jobs .now time::before{background:var(--short);box-shadow:none}
+.jobs .role{font-weight:600}.jobs p+p{margin-top:6px}.tag{display:inline-block;margin-left:8px;padding:3px 12px;border-radius:99px;background:var(--seed);font:600 14px/1.5 "Be Vietnam Pro",sans-serif;vertical-align:3px}
+.key{display:flex;gap:24px;margin-top:18px;flex-wrap:wrap}.key span{display:flex;gap:9px;align-items:center;font-weight:500}.key span::before{content:"";width:12px;height:12px;border-radius:50% 50% 50% 0;background:#d7365f}.key span+span::before{background:#fff;box-shadow:inset 0 0 0 2.5px var(--leaf)}
+@media(max-width:700px){.jobs li{grid-template-columns:1fr}}
+</style>
+<div class="pink top"><div class="wrap"><h1>Experience</h1><p class="lead">Product, community and student leadership.</p><div class="key"><span>Current</span><span>Past</span></div></div></div>
+<div class="band" style="padding-top:28px"><div class="wrap"><ul class="jobs">
+  <li class="now"><time>Nov 2026 – Present</time><div><h3>Netpreme × HBSA PM Case Competition <span class="tag">Finalist</span></h3><p class="role">Product Lead, Market Strategy &amp; Monetization</p><p>Led product strategy for a four-person team, from problem definition to an 18-month recommendation. Named one of five finalists. <a href="#netpreme">Read the case</a></p></div></li>
+  <li class="now"><time>Oct 2026 – Present</time><div><h3>Career Launch Tech Initiative (CLTI)</h3><p class="role">Technical Product Manager Intern</p><p>Designed an AI-assisted research process that scales to 50 funding and partner opportunities a week, and fixed the logic behind inconsistent answers in a mock interview feature.</p></div></li>
+  <li><time>Aug 2025 – Dec 2025</time><div><h3>United Nations Academic Impact</h3><p class="role">Product Development Intern</p><p>Joined the founding team of a student-opportunity platform and ran 30+ user tests that shaped five core pages.</p></div></li>
+  <li class="now"><time>Aug 2026 – Present</time><div><h3>UC Berkeley Undergraduate Admissions</h3><p class="role">Student Admissions Advisor</p><p>Advise 20+ applicants a week on UC applications and campus resources.</p></div></li>
+  <li class="now"><time>Feb 2026 – Present</time><div><h3>UC Berkeley Girls Who Code</h3><p class="role">Vice President</p><p>Lead five internal teams, build partnerships with Uber, Amazon and UC Berkeley CDSS, and run four technical workshops a semester for 25+ beginner coders.</p></div></li>
+  <li class="now"><time>Feb 2026 – Present</time><div><h3>UC Berkeley ANOVA</h3><p class="role">Computer Science Mentor</p><p>Teach computer science to 100+ students across eight school sites, and managed a hackathon with 50+ participants.</p></div></li>
+  <li class="now"><time>Aug 2026 – Present</time><div><h3>ASUC Office of the Transfer Student Representative</h3><p class="role">Community Outreach Associate</p><p>Connect incoming and non-traditional transfer students with campus life through town halls, resource-sharing events, and guidance on transfer programs, basic needs and housing.</p></div></li>
+  <li class="now"><time>Aug 2026 – Present</time><div><h3>California College Corps (Dorothy Day House)</h3><p class="role">Thrift Store Operations Volunteer</p><p>Help serve 500+ hot meals a day to unhoused neighbors in downtown Berkeley, run retail at Dorothy’s Closet to fund emergency shelter and social services, and train new volunteers.</p></div></li>
+  <li><time>Jun 2023 – Dec 2025</time><div><h3>El Camino College Outreach &amp; School Relations</h3><p class="role">El Camino College Ambassador</p><p>Won the annual outreach competition with a record 650+ prospective students registered across LA County, led 700+ visitors on tours, and analyzed student data to improve outreach.</p></div></li>
+  <li><time>Jun 2023 – Jun 2025</time><div><h3>El Camino College Associated Students Organization (ASO)</h3><p class="role">Director of Academic Affairs</p><p>See a rebuilt version of my data work here in the <a href="#course-demand">course demand dashboard</a>.</p></div></li>
+</ul></div></div>
+</section>
+
+<!-- ============ PRODUCTS ============ -->
+<section class="view" id="v-products">
+<style>
+.prod{display:grid;grid-template-columns:1.1fr 1fr;background:#fff;border-radius:36px 36px 36px 8px;overflow:hidden;text-decoration:none}.prod+.prod{margin-top:32px}
+.prod .txt{padding:clamp(24px,4vw,44px);align-self:center}.prod p{margin-top:12px}.prod .go{display:inline-block;margin-top:20px;font-weight:600;text-decoration:underline;text-decoration-thickness:2px}.prod:hover .go{background:var(--seed)}
+.prod .art{background:var(--mint);display:grid;align-content:center;padding:28px}.prod .art img{border-radius:10px}
+.art .r{display:grid;grid-template-columns:88px 1fr;gap:12px;align-items:center;margin-block:7px;font-size:15px;font-weight:500}.art .r i{display:flex;gap:2px;height:22px}.art b{background:var(--seats)}.art u{background:var(--short);border-radius:0 4px 4px 0}
+@media(max-width:800px){.prod{grid-template-columns:1fr}.prod .art{order:-1}}
+</style>
+<div class="pink top"><div class="wrap"><h1>Products</h1><p class="lead">Pick a project to see the problem, what I did and how it turned out.</p></div></div>
+<div class="band blush"><div class="wrap">
+  <a class="prod" href="#netpreme"><div class="txt"><h2>Netpreme × HBSA PM Case Competition</h2><p>Which AI memory product should a startup sell first? My team’s answer, with the market sizing and pricing behind it. One of five finalist teams.</p><span class="go">Open the case</span></div><div class="art" style="background:#dcd8f5"><img src="deck/s-04.jpg" alt="Slide from the deck listing six reasons to sell XM-Serve first"></div></a>
+  <a class="prod" href="#course-demand"><div class="txt"><h2>Course Demand Dashboard</h2><p>Three messy data sources turned into one view that shows deans which classes students actually need. A replica of my ASO data work, built with sample data.</p><span class="go">Open the dashboard</span></div><div class="art" id="art" aria-hidden="true"></div></a>
+</div></div>
+</section>
+
+<!-- ============ NETPREME ============ -->
+<section class="view" id="v-netpreme">
+<style>
+.facts{display:flex;flex-wrap:wrap;gap:12px 44px;margin-top:24px}.facts dt{font-size:15px}.facts dd{margin:0;font-weight:600}
+.ans{display:grid;grid-template-columns:1fr 1fr;gap:32px 64px}.ans p{margin-top:12px}
+.gantt{margin-top:28px;display:grid;gap:16px}.gr{display:grid;grid-template-columns:130px 1fr;gap:16px;align-items:center;font-weight:600}.trk{position:relative;height:44px;background:#fff;border-radius:6px}.trk i{position:absolute;inset-block:0;border-radius:6px}.trk span{position:absolute;top:50%;transform:translateY(-50%);white-space:nowrap}
+.axis{position:relative;height:24px;font-size:14.5px;font-weight:400}.axis span{position:absolute;transform:translateX(-50%)}.axis span:first-child{transform:none}.axis span:last-child{transform:translateX(-100%)}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:24px 40px;margin-top:28px}.nums .big{font-size:clamp(38px,5vw,54px)}
+.did{display:grid;grid-template-columns:1fr 1fr;gap:26px 64px;margin-top:26px}.did p{margin-top:4px}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap}.cta p{margin-top:8px}
+@media(max-width:760px){.ans,.did,.nums{grid-template-columns:1fr}.gr{grid-template-columns:1fr;gap:6px}.gr .axis{margin-top:-8px}.gr:last-child>b{display:none}}
+</style>
+<div class="pink top"><div class="wrap"><a class="back" href="#products">Back to products</a><h1>Netpreme × HBSA PM Case Competition</h1><p class="lead">Helping an AI infrastructure startup decide what to sell first.</p>
+  <dl class="facts"><div><dt>My role</dt><dd>Product Lead, Market Strategy &amp; Monetization</dd></div><div><dt>Team</dt><dd>IKEA</dd></div><div><dt>Started</dt><dd>November 2026</dd></div><div><dt>Result</dt><dd>One of five finalists</dd></div></dl>
+  <p style="margin-top:26px"><a class="btn" href="files/Netpreme_XM-Serve_Case.pdf" data-view="#netpreme-deck" target="_blank" rel="noopener">View full deck (PDF)</a></p></div></div>
+<div class="band"><div class="wrap ans">
+  <div><h2>The problem</h2><p>Netpreme has two AI memory products and 18 months to bring in revenue. XM-Serve runs on the NVIDIA GPUs customers already own. The XM-100 MPU is a chip that other companies would have to design into their hardware. Which one comes first, and who buys it?</p></div>
+  <div><h2>Our recommendation</h2><p>Lead with XM-Serve and keep the MPU as a funded option, in an 80/20 split. XM-Serve earns recurring revenue sooner, and its customer pilots produce the performance data that helps sell the chip later.</p></div></div></div>
+<div class="band mint"><div class="wrap"><h2>XM-Serve could earn its first revenue years sooner</h2>
+  <div class="gantt" role="img" aria-label="Estimated time to first revenue: XM-Serve months 6 to 9, MPU months 24 to 36">
+    <div class="gr"><b>XM-Serve</b><div class="trk"><i style="left:16.67%;width:8.33%;background:var(--short)"></i><span style="left:27%">Months 6–9</span></div></div>
+    <div class="gr"><b>MPU</b><div class="trk"><i style="left:66.67%;width:33.33%;background:var(--seats)"></i><span style="right:35%">Months 24–36</span></div></div>
+    <div class="gr"><b></b><div class="axis"><span style="left:0">Month 0</span><span style="left:33.3%">12</span><span style="left:66.7%">24</span><span style="left:100%">36</span></div></div></div>
+  <div class="nums"><div><div class="big">$50M vs. $20M</div><p>Market each product can realistically reach per year, XM-Serve against the MPU.</p></div><div><div class="big">7%</div><p>Speed gain a customer needs to break even on the fee. Netpreme’s benchmark reports 30%.</p></div><div><div class="big">+$40.6K</div><p>Estimated extra monthly profit for a customer running 64 GPUs, if the added capacity sells at the same price.</p></div></div>
+  <p class="small" style="margin-top:24px">These are our team’s estimates. The assumptions and sources are in the deck.</p></div></div>
+<div class="band"><div class="wrap"><h2>What I did</h2><div class="did">
+  <div><h3>Owned the strategy</h3><p>Took the team from problem definition to a final recommendation, comparing a slow path that depends on partners with a faster one.</p></div>
+  <div><h3>Wrote the requirements</h3><p>Identified the target audience and their pain points, then turned them into a prioritized product requirements document.</p></div>
+  <div><h3>Sized the market</h3><p>Built bottom-up market and unit-economics models from public filings and pricing data, with sensitivity checks on the assumptions.</p></div>
+  <div><h3>Pulled it together</h3><p>Combined my teammates’ segmentation and prototype work into one deck and report, using SQL, Figma and Jira along the way.</p></div></div></div></div>
+<div class="band blush"><div class="wrap cta"><div><h2>Want the details?</h2><p>All 14 slides, including the roadmap and target customers.</p></div><a class="btn" href="files/Netpreme_XM-Serve_Case.pdf" data-view="#netpreme-deck" target="_blank" rel="noopener">View full deck (PDF)</a></div></div>
+</section>
+
+<!-- ============ DASHBOARD ============ -->
+<section class="view" id="v-course-demand">
+<style>
+.pipe{display:grid;grid-template-columns:1.25fr 1fr 1fr 1fr;gap:34px;margin-top:28px}.pipe>div{position:relative;background:#fff;border-radius:20px 20px 20px 5px;padding:18px 20px;display:flex;flex-direction:column;justify-content:center}.pipe>div+div::before{content:"";position:absolute;left:-25px;top:50%;width:12px;height:12px;border:solid var(--leaf);border-width:3px 3px 0 0;transform:translateY(-50%) rotate(45deg)}
+.pipe li+li{border-top:2px solid var(--mint);margin-top:6px;padding-top:6px}
+.dash{border:3px solid var(--leaf);border-radius:28px 28px 28px 8px;padding:clamp(18px,3vw,34px);margin-top:26px}
+.filt{display:flex;flex-wrap:wrap;gap:8px}.filt button{min-height:44px;padding:6px 18px;border:2px solid var(--leaf);border-radius:99px;background:#fff;color:inherit;font:500 16px/1.2 "Be Vietnam Pro",sans-serif;cursor:pointer}.filt button:hover{background:var(--blush)}.filt button[aria-pressed=true]{background:var(--leaf);color:#fff}
+.kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-block:26px}.kpi .big{font-size:clamp(32px,5vw,48px)}
+.leg{display:flex;flex-wrap:wrap;gap:6px 22px;margin:4px 0 12px}.leg span{display:flex;align-items:center;gap:8px;font-size:15px}.leg i{width:14px;height:14px;border-radius:4px}
+.bar{display:grid;grid-template-columns:210px 1fr 86px;gap:14px;align-items:center;padding:7px 8px;margin-inline:-8px;border-radius:8px;position:relative}.bar:hover,.bar:focus{background:var(--blush)}.bar .t{display:flex;gap:2px;height:20px}.bar .t i{border-radius:4px 0 0 4px;background:var(--seats)}.bar .t u{border-radius:0 4px 4px 0;background:var(--short)}.bar .n{font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
+.bar .tip{display:none;position:absolute;left:224px;top:100%;z-index:3;background:var(--leaf);color:#fff;padding:10px 14px;border-radius:10px;font-size:14.5px;pointer-events:none}.bar:hover .tip,.bar:focus .tip{display:block}
+.brief{display:grid;grid-template-columns:1fr 1.4fr;gap:28px 56px;align-items:start}.sheet{background:#fff;padding:clamp(22px,3.4vw,38px);border-radius:6px}.sheet ol{margin:14px 0 0;padding-left:22px}.sheet li{margin-top:8px}
+details{margin-top:18px}summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center;text-decoration:underline;text-underline-offset:4px}pre{overflow-x:auto;margin:8px 0 0;padding:18px;background:#17402c;color:#fff;border-radius:12px;font-size:14px;line-height:1.55}
+.sc{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px}th,td{padding:8px 10px;text-align:right;border-bottom:1px solid var(--line)}th:first-child,td:first-child{text-align:left}
+@media(max-width:760px){.pipe{grid-template-columns:1fr}.pipe>div+div::before{left:50%;top:-25px;transform:translateX(-50%) rotate(135deg)}.brief{grid-template-columns:1fr}.kpi{gap:12px}.kpi p{font-size:14px;line-height:1.35}.bar{grid-template-columns:1fr auto;gap:4px 12px}.bar .t{grid-row:2;grid-column:1/-1}.bar .tip{left:8px}table{font-size:13px}th,td{padding:7px 4px}}
+</style>
+<div class="pink top"><div class="wrap"><a class="back" href="#products">Back to products</a><h1>Course Demand Dashboard</h1><p class="lead">A replica of my ASO data work, built with sample data.</p></div></div>
+<div class="band"><div class="wrap ans"><div><h2>The problem</h2><p>Course demand lived in three messy places: enrollment exports, waitlists and student surveys. Deans couldn’t see which classes students actually needed.</p></div><div><h2>What I did</h2><p>I consolidated everything into clean datasets and dashboards that stakeholders could read in a minute. This is a rebuilt version with made-up numbers.</p></div></div></div>
+<div class="band mint"><div class="wrap"><h2>From three sources to one page</h2><div class="pipe">
+  <div><ul><li>Enrollment export</li><li>Waitlist log</li><li>Student survey</li></ul></div><div><h3>SQL</h3><p>Clean and join</p></div><div><h3>Power BI / Tableau</h3><p>Build the dashboard</p></div><div><h3>One-page brief</h3><p>Hand it to the deans</p></div></div>
+  <details><summary>See the SQL idea</summary><pre><code>-- One row per student per course, so nobody is counted twice
+WITH demand AS (
+  SELECT student_id, course_id, 1 AS source FROM enrollment
+  UNION ALL
+  SELECT student_id, course_id, 2 FROM waitlist
+  UNION ALL
+  SELECT student_id, course_id, 3 FROM survey_requests
+),
+one_each AS (
+  SELECT student_id, course_id, MIN(source) AS source
+  FROM demand
+  GROUP BY student_id, course_id
+)
+SELECT c.course_name, c.seats,
+       COUNT(o.student_id)           AS students_who_want_in,
+       COUNT(o.student_id) - c.seats AS seats_short
+FROM courses c
+LEFT JOIN one_each o ON o.course_id = c.course_id
+GROUP BY c.course_id, c.course_name, c.seats
+ORDER BY seats_short DESC;</code></pre></details></div></div>
+<div class="band"><div class="wrap"><h2>Which classes need more seats?</h2><p style="margin-top:10px">Choose a department to update the numbers and the brief below. All of the data here is made up.</p>
+  <div class="dash"><div class="filt" id="filt" role="group" aria-label="Department"></div><div class="kpi" id="kpi" aria-live="polite"></div>
+    <div class="leg"><span><i style="background:var(--seats)"></i>Seats offered</span><span><i style="background:var(--short)"></i>Students without a seat</span></div><div id="bars"></div>
+    <details><summary>See the numbers as a table</summary><div class="sc"><table><thead><tr><th>Course</th><th>Seats</th><th>Enrolled</th><th>Waitlist</th><th>Survey only</th><th>Short</th></tr></thead><tbody id="tb"></tbody></table></div></details></div></div></div>
+<div class="band blush"><div class="wrap brief"><div><h2>The brief a dean would get</h2><p style="margin-top:12px">Most people won’t open a dashboard every week, so the last step is a short page that says what to do next.</p></div><div class="sheet" id="brief" aria-live="polite"></div></div></div>
+</section>
+
+<!-- ============ VIEWERS (used where the browser can't open PDFs in place) ============ -->
+<section class="view" id="v-netpreme-deck"><div class="pink top"><div class="wrap"><a class="back" href="#netpreme">Back to the case</a><h1>Full deck</h1><p class="lead">Netpreme × HBSA PM Case Competition, 14 slides.</p></div></div><div class="band blush"><div class="wrap" id="slides" style="display:grid;gap:22px"></div></div></section>
+<section class="view" id="v-resume"><div class="pink top"><div class="wrap"><h1>Resume</h1></div></div><div class="band blush"><div class="wrap" style="max-width:940px"><img src="img/resume.png" loading="lazy" alt="Kelly Nguyen’s one-page resume, covering education, experience, projects, leadership and skills" style="width:100%"></div></div></section>
+</main>
+
+<style>
+footer{background:var(--leaf);color:#fff}footer .wrap{padding-block:clamp(44px,6vw,68px)}footer ul{display:grid;gap:10px;margin-top:20px}footer li{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px}footer li a{font:600 clamp(20px,3.4vw,28px)/1.3 "Baloo 2",sans-serif;overflow-wrap:anywhere;padding-block:6px}footer li a:hover{color:var(--flesh)}footer button{min-height:44px;padding:4px 18px;border:2px solid #fff;border-radius:99px;background:none;color:#fff;font:500 15px "Be Vietnam Pro",sans-serif;cursor:pointer}footer button:hover{background:#fff;color:var(--leaf)}
+</style>
+<footer id="contact"><div class="wrap"><h2>Feel free to contact me here:</h2><ul><li><a href="mailto:kellykimnguyen@berkeley.edu">kellykimnguyen@berkeley.edu</a><button type="button" id="copy">Copy email</button></li><li><a href="https://www.linkedin.com/in/guavas" target="_blank" rel="noopener">linkedin.com/in/guavas</a></li></ul></div></footer>
+
+<script>{
+const $=i=>document.getElementById(i), all=s=>[...document.querySelectorAll(s)];
+
+$('slides').innerHTML=Array.from({length:14},(_,i)=>`<img loading="lazy" width="1440" height="810" style="height:auto;border-radius:10px" src="deck/s-${String(i+1).padStart(2,'0')}.jpg" alt="Slide ${i+1} of 14">`).join('');
+
+// Inside a preview frame PDFs can't open, so show the same pages as images instead
+if(self!==top)all('[data-view]').forEach(a=>{a.href=a.dataset.view;a.removeAttribute('target')});
+
+// Pages
+const names={home:'',about:'About me',experience:'Experience',products:'Products',netpreme:'Netpreme case','course-demand':'Course demand dashboard','netpreme-deck':'Full deck',resume:'Resume'};
+const parent={netpreme:'products','course-demand':'products','netpreme-deck':'products'};
+let first=true;
+const show=()=>{let k=location.hash.slice(1);if(k==='main'){$('main').focus();return}if(!(k in names))k='home';
+  all('.view').forEach(v=>v.hidden=v.id!=='v-'+k);
+  all('nav a').forEach(a=>{const h=a.dataset.view||a.getAttribute('href');h==='#'+(parent[k]||k)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
+  document.title=(names[k]?names[k]+' | ':'')+'Kelly Nguyen';
+  if(!first){scrollTo(0,0);$('main').focus({preventScroll:true})}first=false};
+addEventListener('hashchange',show);show();
+
+$('copy').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('kellykimnguyen@berkeley.edu');b.textContent='Copied'}catch{b.textContent='Select the address to copy it'}setTimeout(()=>b.textContent='Copy email',2200)};
+
+// Dashboard. Sample data: course, department, seats, enrolled, waitlist, survey-only requests
+const data=[['Intro to Statistics','Math',180,180,64,41],['Calculus I','Math',140,140,38,17],['Linear Algebra','Math',70,66,0,9],['General Chemistry','Science',120,120,57,28],['Human Anatomy','Science',96,96,61,35],['Intro to Biology','Science',150,144,0,18],['Intro to Psychology','Social science',200,200,33,14],['Microeconomics','Social science',130,130,22,11],['Cultural Anthropology','Social science',80,63,0,8],['Financial Accounting','Business',110,110,46,20],['Business Law','Business',75,71,0,12],['Intro to Marketing','Business',60,52,0,6]]
+ .map(([c,d,s,e,w,q])=>({c,d,s,e,w,q,want:e+w+q,short:Math.max(0,e+w+q-s)})).sort((a,b)=>b.short-a.short);
+const max=Math.max(...data.map(r=>Math.max(r.s,r.want))), depts=['All departments',...new Set(['Math','Science','Social science','Business'])];
+$('art').innerHTML=[['Statistics',0],['Anatomy',4],['Chemistry',3],['Accounting',9]].map(([n])=>{const r=data.find(x=>x.c.includes(n));return `<div class="r"><span>${n}</span><i><b style="width:${r.s/max*100}%"></b><u style="width:${r.short/max*100}%"></u></i></div>`}).join('');
+$('filt').innerHTML=depts.map((d,i)=>`<button type="button" aria-pressed="${!i}">${d}</button>`).join('');
+const SECTION=35, sum=(a,k)=>a.reduce((t,r)=>t+r[k],0);
+const draw=d=>{const rows=data.filter(r=>d===depts[0]||r.d===d), need=rows.filter(r=>r.short>=SECTION/2), topc=rows[0];
+  $('kpi').innerHTML=[[sum(rows,'s'),'seats offered'],[sum(rows,'want'),'students who want in'],[sum(rows,'short'),'students without a seat']].map(([n,l])=>`<div><div class="big">${n.toLocaleString('en-US')}</div><p>${l}</p></div>`).join('');
+  $('bars').innerHTML=rows.map(r=>`<div class="bar" tabindex="0"><span>${r.c}</span><div class="t"><i style="width:${r.s/max*100}%;${r.short?'':'border-radius:4px'}"></i>${r.short?`<u style="width:${r.short/max*100}%"></u>`:''}</div><span class="n">${r.short?r.short+' short':'Enough'}</span><div class="tip">${r.s} seats, ${r.e} enrolled, ${r.w} on the waitlist, ${r.q} asked in the survey</div></div>`).join('');
+  $('tb').innerHTML=rows.map(r=>`<tr><td>${r.c}</td><td>${r.s}</td><td>${r.e}</td><td>${r.w}</td><td>${r.q}</td><td>${r.short}</td></tr>`).join('');
+  $('brief').innerHTML=`<h3>${d===depts[0]?'Course demand, all departments':'Course demand, '+d.toLowerCase()}</h3><p style="margin-top:10px"><b>${topc.c}</b> has the biggest gap, with ${topc.short} students who want a seat and can’t get one.</p><ol>${need.slice(0,4).map(r=>{const n=Math.round(r.short/SECTION);return `<li>Add ${n} section${n>1?'s':''} of ${r.c} (${r.short} short)</li>`}).join('')}</ol><p class="small" style="margin-top:16px">Sample data. Assumes ${SECTION} seats per section, rounded to the nearest section.</p>`};
+$('filt').onclick=e=>{const b=e.target.closest('button');if(!b)return;all('#filt button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw(b.textContent)};
+draw(depts[0]);
+}</script>
+</body>
+</html>
